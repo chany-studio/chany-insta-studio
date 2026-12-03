@@ -7,6 +7,8 @@
 공지 분석 → 레퍼런스 → 릴스 기획·생성·편집 → 썸네일 → 캐러셀 → 캡션·자동 DM → 검수 → 납품
 ```
 
+**사용 설명서:** https://chany-studio.github.io/chany-insta-studio/
+
 ## 들어 있는 것
 
 | 스킬 | 하는 일 |
