@@ -1,0 +1,20 @@
+{
+  "label": "다크 에디토리얼",
+  "summary": "어두운 표지와 미색 종이 바탕, 파란 강조. 잡지 편집 디자인 느낌.",
+  "colors": {
+    "accent": "#0A66F3",
+    "dark": "#020818",
+    "paper": "#F3F0E8",
+    "ink": "#111318",
+    "body": "#3B3F43",
+    "secondary": "#605F5B",
+    "muted": "#71777B",
+    "light_text": "#FFFFFF",
+    "light_sub": "#D6D9DF"
+  },
+  "fonts": {
+    "heavy": ["WantedSans-ExtraBold", "Pretendard-ExtraBold", "NotoSansKR-ExtraBold", "NotoSansKR-Bold", "AppleSDGothicNeo"],
+    "semi": ["WantedSans-SemiBold", "Pretendard-SemiBold", "NotoSansKR-SemiBold", "NotoSansKR-Medium", "AppleSDGothicNeo"],
+    "medium": ["WantedSans-Medium", "Pretendard-Medium", "NotoSansKR-Medium", "NotoSansKR-Regular", "AppleSDGothicNeo"]
+  }
+}

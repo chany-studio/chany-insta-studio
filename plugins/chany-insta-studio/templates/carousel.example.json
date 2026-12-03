@@ -1,0 +1,59 @@
+{
+  "partner": "PARTNER",
+  "partner_logo": "",
+  "date": "2026.12",
+  "format": "video",
+  "duration": 8,
+  "cards": [
+    {
+      "type": "cover",
+      "media": "media/hero.mp4",
+      "kicker": "새 영상 모델 출시",
+      "hook": ["사진 한 장으로", "광고 영상 끝"]
+    },
+    {
+      "type": "feature",
+      "media": ["media/before.mp4", "media/after.mp4"],
+      "title": ["말로 고치는", "카메라 움직임"],
+      "key": "버튼 대신 문장으로 지시합니다",
+      "body": ["'천천히 다가가 줘'라고 쓰면", "그대로 다시 찍어 줍니다"]
+    },
+    {
+      "type": "feature",
+      "media": "media/feature2.mp4",
+      "title": ["컷이 바뀌어도", "얼굴은 그대로"],
+      "key": "사진 한 장을 기준으로 삼아요",
+      "body": ["여러 장면에서 같은 사람이 나옵니다"]
+    },
+    {
+      "type": "feature",
+      "media": "media/feature3.mp4",
+      "title": ["세 번째 기능"],
+      "key": "핵심 문장 한 줄",
+      "body": ["본문은 두 줄까지"]
+    },
+    {
+      "type": "feature",
+      "media": "media/feature4.mp4",
+      "title": ["네 번째 기능"],
+      "key": "핵심 문장 한 줄",
+      "body": ["본문은 두 줄까지"]
+    },
+    {
+      "type": "feature",
+      "media": "media/feature5.mp4",
+      "title": ["다섯 번째 기능"],
+      "key": "핵심 문장 한 줄",
+      "body": ["본문은 두 줄까지"]
+    },
+    {
+      "type": "cta",
+      "media": "media/demo.mp4",
+      "callout": "MODEL 2",
+      "kicker": "지금 바로 써 보기",
+      "headline": ["직접 만들어 보고", "싶으신가요?"],
+      "action": "",
+      "note": ["이 캐러셀에 쓴 프롬프트와 링크를 보내드려요"]
+    }
+  ]
+}

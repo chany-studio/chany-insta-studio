@@ -1,0 +1,20 @@
+{
+  "name": "chany-insta-studio",
+  "owner": {
+    "name": "Chany",
+    "url": "https://github.com/chany-studio"
+  },
+  "metadata": {
+    "description": "Instagram sponsored-content production pipeline: brief audit, reels, 4:5 editorial carousels, 9:16 reel covers, captions and auto-DM copy, with swappable topic and design."
+  },
+  "plugins": [
+    {
+      "name": "chany-insta-studio",
+      "source": "./plugins/chany-insta-studio",
+      "description": "인스타그램 협찬·광고 콘텐츠 제작 과정(공지 분석 → 릴스 → 캐러셀 → 썸네일 → 캡션·자동 DM → 검수·납품)을 계정 주제와 디자인에 맞춰 바꿔 쓰는 플러그인.",
+      "author": { "name": "Chany" },
+      "category": "creative",
+      "tags": ["instagram", "reels", "carousel", "thumbnail", "caption", "sponsored-content", "higgsfield", "korean"]
+    }
+  ]
+}

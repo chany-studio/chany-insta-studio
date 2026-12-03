@@ -1,0 +1,10 @@
+{
+  "name": "chany-insta-studio",
+  "displayName": "Chany's Insta Studio",
+  "version": "0.1.0",
+  "description": "인스타그램 협찬·광고 콘텐츠 제작 과정을 그대로 담은 플러그인. 브랜드 설정 한 번으로 주제·색·글꼴·CTA 를 바꾸고, 릴스·4:5 캐러셀·9:16 썸네일·캡션과 자동 DM 을 같은 순서와 검수 기준으로 만든다.",
+  "author": { "name": "Chany", "url": "https://github.com/chany-studio" },
+  "repository": "https://github.com/chany-studio/chany-insta-studio",
+  "license": "MIT",
+  "keywords": ["instagram", "reels", "carousel", "thumbnail", "caption", "auto-dm", "sponsored-content", "higgsfield", "korean"]
+}

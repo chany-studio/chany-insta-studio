@@ -1,0 +1,20 @@
+{
+  "label": "라이트 매거진",
+  "summary": "흰 종이 바탕과 검은 글자, 빨간 강조. 밝고 깔끔한 생활 잡지 느낌.",
+  "colors": {
+    "accent": "#E8392B",
+    "dark": "#1A1A1A",
+    "paper": "#FFFFFF",
+    "ink": "#121212",
+    "body": "#3A3A3A",
+    "secondary": "#5E5E5E",
+    "muted": "#8A8A8A",
+    "light_text": "#FFFFFF",
+    "light_sub": "#E4E4E4"
+  },
+  "fonts": {
+    "heavy": ["WantedSans-ExtraBold", "Pretendard-ExtraBold", "NotoSansKR-ExtraBold", "NotoSansKR-Bold", "AppleSDGothicNeo"],
+    "semi": ["WantedSans-SemiBold", "Pretendard-SemiBold", "NotoSansKR-SemiBold", "NotoSansKR-Medium", "AppleSDGothicNeo"],
+    "medium": ["WantedSans-Medium", "Pretendard-Medium", "NotoSansKR-Medium", "NotoSansKR-Regular", "AppleSDGothicNeo"]
+  }
+}

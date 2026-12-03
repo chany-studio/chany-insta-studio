@@ -1,0 +1,20 @@
+{
+  "label": "웜 파스텔",
+  "summary": "따뜻한 베이지 바탕과 짙은 갈색 글자, 코랄 강조. 뷰티·푸드·라이프스타일 계정에 어울림.",
+  "colors": {
+    "accent": "#F26B4F",
+    "dark": "#2B1D17",
+    "paper": "#F7EDE2",
+    "ink": "#2B1D17",
+    "body": "#4E3F36",
+    "secondary": "#6E5D52",
+    "muted": "#8F7F74",
+    "light_text": "#FFFFFF",
+    "light_sub": "#F1E3D6"
+  },
+  "fonts": {
+    "heavy": ["WantedSans-ExtraBold", "Pretendard-ExtraBold", "NotoSansKR-ExtraBold", "NotoSansKR-Bold", "AppleSDGothicNeo"],
+    "semi": ["WantedSans-SemiBold", "Pretendard-SemiBold", "NotoSansKR-SemiBold", "NotoSansKR-Medium", "AppleSDGothicNeo"],
+    "medium": ["WantedSans-Medium", "Pretendard-Medium", "NotoSansKR-Medium", "NotoSansKR-Regular", "AppleSDGothicNeo"]
+  }
+}
